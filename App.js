@@ -36,7 +36,7 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "rgb(255, 247, 247)",
+    backgroundColor: "rgb(255, 255, 255)",
     alignItems: "center",
     justifyContent: "space-between"
   },
